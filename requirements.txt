@@ -1,0 +1,5 @@
+django>=6.0,<7.0
+djangorestframework>=3.16
+requests>=2.31
+polyline>=2.0
+uszipcode>=1.0
